@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Price-Beat Guarantee — AVO Transportation</title>
+<title>Vendor Price-Beat Policy — AVO Fleet &amp; Dealership Detailing</title>
 <link rel="icon" type="image/png" href="assets/favicon-64.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -119,6 +119,14 @@
   }
   .foot .contact strong{ color:var(--ink); font-size:9.5pt; display:block; margin-bottom:2px; }
   .foot .eff{ text-align:right; font-family:'Space Mono',monospace; letter-spacing:0.04em; }
+  @media screen and (max-width:900px){
+    body{ padding:16px 12px; }
+    .sheet{ width:auto; min-height:0; padding:26px 20px; }
+    .grid2{ grid-template-columns:1fr; gap:0; }
+    .masthead, .foot{ flex-wrap:wrap; gap:10px; }
+    .foot .eff{ text-align:left; }
+    h1{ font-size:24pt; }
+  }
   /* print rules */
   @media print {
     html,body{ background:#fff; padding:0; }
@@ -135,24 +143,24 @@
       <img src="assets/avo-symbol.png" alt="" style="height:42px;width:auto;">
       <div class="brand">AVO<span>.</span></div>
     </div>
-    <div class="doctype">Price-Beat Policy &middot; v1.0</div>
+    <div class="doctype">Vendor Price-Beat Policy &middot; v2.0</div>
   </div>
 
-  <h1>We'll Beat Any <span class="hl">Written Quote</span>.</h1>
-  <p class="tagline">Hand this card to any customer comparing prices &mdash; or any crew member asked, "Can you really beat that?" Yes, here's how.</p>
+  <h1>We'll Beat Your <span class="hl">Current Vendor</span>.</h1>
+  <p class="tagline">Hand this sheet to any manager comparing detail vendors &mdash; or any crew member asked, "Can you really beat our current guy?" Yes, here's how.</p>
 
   <div class="promise">
     <div class="label">The Promise</div>
-    <div class="text">AVO will beat any qualifying written competitor quote by 5%, down to our $89 minimum service charge.</div>
+    <div class="text">AVO will beat any qualifying written per-unit rate from your current detailing vendor by 5%, down to our Partner-tier (Tier 3) contract rates.</div>
   </div>
 
   <section>
     <h2>How It Works</h2>
     <ol class="steps">
-      <li>Customer gets a written estimate from another licensed Denver-metro service company.</li>
-      <li>Customer sends the estimate to AVO (email, photo, attached to the website quote form) <strong>before</strong> booking.</li>
-      <li>AVO matches the scope of work, beats their price by 5%, and confirms the new price in writing.</li>
-      <li>Customer approves &mdash; AVO gets to work.</li>
+      <li>The business sends AVO a written quote or a recent invoice from its current detailing vendor showing per-unit rates.</li>
+      <li>AVO matches the scope: service level, vehicle types, monthly volume, and on-site vs. pickup &amp; return.</li>
+      <li>AVO beats the vendor's per-unit rate by 5% and confirms the new rate in writing as the contract rate.</li>
+      <li>The business signs a month-to-month plan &mdash; the rate stays locked while the agreement is active.</li>
     </ol>
   </section>
 
@@ -160,11 +168,11 @@
     <section>
       <h2>What Qualifies</h2>
       <ul class="check">
-        <li>Written estimate (paper, PDF, email, screenshot) from a <strong>licensed and insured</strong> Denver-metro competitor</li>
-        <li>For a <strong>comparable scope of work</strong> &mdash; same service, same volume or area, same items</li>
-        <li>Dated within the last <strong>30 days</strong></li>
-        <li>Presented to AVO <strong>before booking</strong></li>
-        <li>For services in AVO's standard area: Denver, Aurora, Boulder, &amp; the Front Range</li>
+        <li>Written quote or invoice (paper, PDF, email, screenshot) from a <strong>licensed and insured</strong> Denver-metro detailing vendor</li>
+        <li>For a <strong>comparable scope</strong> &mdash; same service level, vehicle types, and monthly volume</li>
+        <li>Dated within the last <strong>60 days</strong></li>
+        <li>Presented to AVO <strong>before signing</strong> a contract</li>
+        <li>For locations in AVO's service area: the Denver metro</li>
       </ul>
     </section>
 
@@ -172,11 +180,11 @@
       <h2>What's Excluded</h2>
       <ul class="cross">
         <li>Verbal quotes or "starting at" placeholder pricing</li>
-        <li>Aggregator auto-quotes (Thumbtack, Yelp instant quotes)</li>
-        <li>Quotes from unlicensed or uninsured providers</li>
-        <li>Promotional, coupon, or one-time pricing not generally available</li>
-        <li>Jobs AVO cannot accept liability for (hazardous materials, etc.)</li>
-        <li>Final price cannot go below AVO's <strong>$89 minimum</strong> service charge</li>
+        <li>In-house porter or employee labor costs (not a vendor rate)</li>
+        <li>Rates from unlicensed or uninsured providers</li>
+        <li>Promotional or one-time pricing not generally available</li>
+        <li>Services AVO doesn't perform (biohazard, full paint correction beyond spec)</li>
+        <li>Rates cannot go below AVO's <strong>Partner-tier (Tier 3)</strong> contract rates</li>
       </ul>
     </section>
   </div>
@@ -184,19 +192,19 @@
   <section>
     <h2>Worked Example</h2>
     <div class="example">
-      <strong>Customer shows:</strong> a $400 written quote from a national chain for a half-trailer load.<br>
-      <strong>AVO published rate</strong> for a half-trailer load: <em>from $319</em>.<br>
-      <strong>Price-beat math:</strong> $400 minus 5% &equals; <em>$380</em>.<br>
-      Customer pays the lower of the two &mdash; in this case AVO's published $319 already wins, so the price-beat doesn't even need to kick in. (If the competitor quote had been below $319, AVO would beat it by 5% down to the $89 floor.)
+      <strong>Dealer shows:</strong> an invoice at $120 per full recon, about 20 units a month.<br>
+      <strong>AVO Tier 1 rate</strong> (10&ndash;24 units/month) for a full recon: <em>$89</em>.<br>
+      <strong>Price-beat math:</strong> $120 minus 5% &equals; <em>$114</em>.<br>
+      The dealer pays the lower of the two &mdash; AVO's published $89 already wins, so the price-beat doesn't even need to kick in. (If the vendor's rate had been $85, AVO would beat it by 5% to about $81, which is still above the $79 Partner-tier floor.)
     </div>
   </section>
 
   <section>
-    <h2>For Crew On The Job</h2>
+    <h2>For Crew &amp; Sales</h2>
     <ul class="check">
-      <li>If a customer asks about price-matching, give them this card.</li>
-      <li>If they hand you a competitor quote on-site, photograph it and text it to dispatch <strong>before</strong> agreeing to a price. The 5% beat is calculated then; do not promise a number on the spot.</li>
-      <li>Add-on surcharges (heavy materials, excessive stairs, specialty disposal) are quoted separately and are <strong>not</strong> part of the price-beat calculation.</li>
+      <li>If a manager asks about matching their current vendor, give them this sheet.</li>
+      <li>Ask for the quote or invoice and photograph it <strong>before</strong> agreeing to a rate. The 5% beat is confirmed in writing afterward; do not promise a number on the spot.</li>
+      <li>Add-ons and condition surcharges (heavy soil, pet hair, overspray, oversized vehicles) are quoted separately and are <strong>not</strong> part of the price-beat calculation.</li>
     </ul>
   </section>
 
