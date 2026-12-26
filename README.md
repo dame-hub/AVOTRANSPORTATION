@@ -1,6 +1,6 @@
 # AVO Transportation — Website
 
-Static website for **AVO Transportation LLC** (Denver / Aurora / Boulder / Front Range).
+Static website for **AVO Transportation LLC** — business-only fleet, dealership & collision detailing (Denver metro: Aurora, Denver, Brighton & the Front Range). No residential, junk-removal, or retail jobs.
 Pure HTML + CSS + JS — no framework, no build step. Deploys on **GitHub Pages**, with quote-form submissions landing in **your own Google Sheet** and **emailing you** automatically.
 
 ---
@@ -10,12 +10,13 @@ Pure HTML + CSS + JS — no framework, no build step. Deploys on **GitHub Pages*
 | File / folder | Purpose |
 | --- | --- |
 | `index.html` | Home |
-| `services.html` | Services & service pricing |
-| `pricing.html` | Comparison chart + price-beat guarantee + FAQ |
+| `services.html` | Services by account type (dealerships, collision shops, auctions, fleets) + per-unit rates |
+| `pricing.html` | First 5 Free offer, volume tiers (10–80+/mo), full rate table, market comparison, vendor price-beat + FAQ |
 | `about.html` | About / Why Us / Service areas |
 | `contact.html` | Contact info + quote form |
 | `404.html` | Custom not-found page |
-| `price-beat-policy.html` | One-page printable policy for customers + crew |
+| `price-beat-policy.html` | One-page printable vendor price-beat policy for managers + crew |
+| `fleet-detailing-portfolio.html` / `AVO-Fleet-Detailing-Portfolio.pdf` | Dealer partnership leave-behind (linked from the site footer and Services page) |
 | `google-apps-script.gs` | The backend that captures leads → Sheet + email |
 | `assets/` | Logo, symbol mark, and favicons |
 | `robots.txt`, `sitemap.xml` | Search-engine basics |
@@ -124,7 +125,7 @@ If you ever want the source itself hidden too, GitHub Pages can serve from a **p
 
 ## Editing tips
 
-- **Prices** live in `services.html` *and* `pricing.html` — keep them in sync.
+- **Prices** live in `services.html`, `pricing.html` (rate table + JSON-LD), the `index.html` JSON-LD, and the dealer portfolio (HTML + PDF) — keep them in sync. Tier rates are base × 0.90 / 0.85 / 0.80, rounded.
 - **Menu** is the `<nav>` block at the top of each page.
 - **Colors** are CSS variables at the top of each page's `<style>` (`--accent:#ff6b35;` etc.).
 - **Logo** files are in `assets/` (`avo-symbol.png` = the mark, `avo-logo-full.png` = full lockup).
